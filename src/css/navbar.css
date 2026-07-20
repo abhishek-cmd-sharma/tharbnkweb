@@ -1,0 +1,60 @@
+#topnav {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  z-index: 999;
+  background: linear-gradient(90deg, #f7f9ff, #cdd9ff);
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  margin-right: 6px;
+}
+
+.navigation-menu {
+  list-style: none;
+  display: flex;
+  gap: 28px;
+  margin-left: auto;
+}
+
+.navigation-menu li a {
+  text-decoration: none;
+  font-weight: 600;
+  color: #0f172a;
+  font-size: 14px;
+}
+
+.menu-arrow,
+.submenu-arrow {
+  margin-left: 6px;
+  font-size: 10px;
+}
+
+.buy-button {
+  margin-left: 16px;
+}
+
+.btn-primary {
+  background: #1d4ed8;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.btn-primary:hover {
+  background: #1e40af;
+}
+
+.menu-extras {
+  display: none;
+}
